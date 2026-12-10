@@ -1,0 +1,12 @@
+{
+  "slug": "greensboro-audit",
+  "nodeId": "greensboro-audit",
+  "title": "Greensboro spending audit",
+  "shortLabel": "Greensboro audit",
+  "question": "Where does Greensboro's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-greensboro-audit",
+  "benchmarkToolsSha": null
+}
